@@ -131,11 +131,6 @@ Checkpoints are saved to `checkpoints/` and training logs to `logs/`.
 
 ---
 
-## Training Curves
-
-![Training Curves](outputs/eval/training_curves.png)
-
----
 
 ## Project Structure
 
